@@ -3,7 +3,8 @@ import { StyleSheet, Text, View } from 'react-native';
 
 import { Screen } from '@/components/Screen';
 import { theme } from '@/components/theme';
-import { isTermId, t, term } from '@/i18n';
+import { getExercise } from '@/domain/exercises';
+import { formatPrescription, GLOSSARY, isTermId, t, term } from '@/i18n';
 import { usePlanState } from '@/state/plan-store';
 
 export default function Plan() {
@@ -19,10 +20,12 @@ export default function Plan() {
             {day.deload ? ` · ${term('deload')}` : ''}
           </Text>
           {day.exercises.map((p) => (
-            <Text key={p.exerciseId}>
-              {isTermId(p.exerciseId) ? term(p.exerciseId) : p.exerciseId}: {p.sets} × {p.target.min}-{p.target.max},
-              RIR {p.targetRir}
-            </Text>
+            <View key={p.exerciseId}>
+              <Text>{formatPrescription(p, getExercise(p.exerciseId).unit)}</Text>
+              <Text style={styles.muted}>
+                {isTermId(p.exerciseId) ? GLOSSARY[p.exerciseId].en : ''} · {term('rir')}: {p.targetRir}
+              </Text>
+            </View>
           ))}
         </View>
       ))}
@@ -39,4 +42,5 @@ const styles = StyleSheet.create({
     gap: 4,
   },
   heading: { fontWeight: '600', marginBottom: 4 },
+  muted: { color: theme.colors.muted, fontSize: 13 },
 });

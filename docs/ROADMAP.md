@@ -17,4 +17,4 @@ Brifdəki mərhələlərə əsaslanır. Hər mərhələ test olunmadan növbəti
 - Tətbiqin adı və paket identifikatoru (bundle id): hazırda `az.calisthenics.app` müvəqqətidir. Mağazada dərc olunandan sonra dəyişmir.
 - Premium nə vaxt: brifdə "ilk gündən ödəniş yoxdur" yazılıb; indiki plan onu beta-dan sonra əlavə etməkdir, amma struktur artıq hazırdır.
 - Split: 3 gün = bütün bədən (full body), 4 gün = üst/alt (upper/lower). Metodologiya bölməsi təsdiqlənəndə `src/domain/rules.ts` yenilənəcək.
-- Terminlərin azərbaycanca adları `src/i18n/glossary.ts`-də qaralama kimidir, yoxlanmalıdır.
+- Əsas hərəkət adları Elmarın siyahısındandır; variantların adları (məsələn "Dizlər üstə jim") ondan törədilib və yoxlana bilər.

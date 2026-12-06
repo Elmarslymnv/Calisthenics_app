@@ -1,7 +1,7 @@
 # Calisthenics App
 
 Azərbaycan üçün calisthenics tətbiqi (Android + iOS): evdə, parkda və minimal avadanlıqla, istifadəçinin səviyyəsinə uyğun 4 həftəlik plan.
-Bütün idman terminləri azərbaycanca və mötərizədə ingiliscə göstərilir, məsələn "Turnikdə dartınma (Pull-up)".
+Bütün idman terminləri azərbaycanca və mötərizədə ingiliscə göstərilir, məsələn "Turnik (Pull-up)". Proqram belə oxunur: "Turnik: 3 yanaşma, hərəsində 8 təkrar (aralarında 60 saniyə istirahət)".
 
 ## Texnologiyalar (Stack)
 

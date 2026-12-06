@@ -1,6 +1,7 @@
 import { az, type Strings } from './az';
 
-export { term, GLOSSARY, isTermId, type TermId } from './glossary';
+export { azName, term, GLOSSARY, isTermId, type TermId } from './glossary';
+export { formatPrescription } from './program';
 
 type Join<K, P> = K extends string ? (P extends string ? `${K}.${P}` : never) : never;
 type Paths<T> = { [K in keyof T]: T[K] extends string ? K : Join<K, Paths<T[K]>> }[keyof T];
